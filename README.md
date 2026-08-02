@@ -1,3 +1,3 @@
 # New project 
 
-This was created by localrepo
+This was created by localrepo.
